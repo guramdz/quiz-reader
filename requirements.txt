@@ -1,0 +1,7 @@
+openai
+pillow
+mss
+pytesseract
+pyttsx3
+keyboard
+python-dotenv

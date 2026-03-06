@@ -1,0 +1,20 @@
+# API Keys და საიდუმლო ფაილები - არასოდეს ატვირთო!
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
